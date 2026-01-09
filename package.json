@@ -82,7 +82,7 @@
         "@angular/common": "19.1.0",
         "@angular/compiler": "19.1.0",
         "@angular/compiler-cli": "19.1.0",
-        "@angular/core": "19.1.0",
+        "@angular/core": "19.2.18",
         "@angular/forms": "19.1.0",
         "@angular/language-service": "19.1.0",
         "@angular/platform-browser": "19.1.0",
